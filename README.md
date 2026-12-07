@@ -1,4 +1,8 @@
-# Tiny checkers engine (4 KB)
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Agony13/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Agony13/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+#  Tiny checkers engine (4 KB)
 
 A checkers engine (8x8 English draughts, OpenSpiel rules) in at most
 4,096 bytes of Python, written for the make.fun bounty "The strongest
